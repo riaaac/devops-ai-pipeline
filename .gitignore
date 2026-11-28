@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Playwright reports & test artifacts
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+results.json
+
+# Environment variables & secrets (CRITICAL for AI API keys later)
+.env
+.env.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
